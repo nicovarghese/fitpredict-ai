@@ -2,8 +2,11 @@ from datetime import date, timedelta
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+from ui.access import require_access
 from database import connect, get_profile
 from ui.components import eyebrow_title, section_header, note_bar, empty_state
+
+require_access()
 
 def render():
     """Render entered workout, calorie, and weight history with export controls."""

@@ -11,6 +11,6 @@ The included `render.yaml` defines a Render Python web service and a persistent 
 
 ## Important before public use
 
-The app currently has no authentication or per-user record isolation. Visitors share the same database and can add or delete records. Keep it private or use demo-only data until access controls and individual data separation are implemented.
+This is a single-owner app, protected by `FITPREDICT_ACCESS_PASSWORD` when hosted on Render. Set a strong password as a Render secret before exposing the service. Every visitor who knows that password enters the same workspace and database, so do not share it with other users.
 
 The food and workout catalogs are bundled under `assets/data/` and are loaded from those project-relative paths.

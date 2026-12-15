@@ -3,9 +3,12 @@ from datetime import date, timedelta
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+from ui.access import require_access
 from database import connect, get_profile
 from calculations import goal_estimate
 from ui.components import empty_state, eyebrow_title, note_bar, section_header, stat_card
+
+require_access()
 from ui.icons import svg
 from ui.preferences import load_preferences
 

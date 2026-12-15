@@ -1,10 +1,12 @@
 from datetime import date
 import streamlit as st
+from ui.access import require_access
 from database import initialize, get_profile
 from ui.styles import apply_styles
 from ui.icons import svg
 from ui.preferences import load_preferences
 
+require_access()
 apply_styles()
 initialize()
 
@@ -34,6 +36,10 @@ with header_cols[1]:
     for col,(title,file,icon) in zip(navcols,visible_pages):
         with col:
             st.page_link(f"pages/{file}",label=title)
+with st.container(horizontal=True, horizontal_alignment="right"):
+    if st.session_state.get("fitpredict_authenticated") and st.button("Sign out", key="fitpredict_sign_out"):
+        st.session_state.pop("fitpredict_authenticated", None)
+        st.rerun()
 
 if active != "Home":
     st.markdown(f'<div class="breadcrumb"><span>Workspace &nbsp; / &nbsp; {active}</span><span>{svg("calendar",16,"#A0AE9B")} &nbsp; {date.today().strftime("%B %d, %Y")} &nbsp; <b style="color:#F2F5EE">{display_name[:1].upper()}</b> &nbsp; {display_name}</span></div>', unsafe_allow_html=True)

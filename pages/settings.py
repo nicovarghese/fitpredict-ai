@@ -1,10 +1,13 @@
 import io
 import pandas as pd
 import streamlit as st
+from ui.access import require_access
 from database import connect, get_profile
 from demo_data import load_demo, clear_demo
 from ui.components import eyebrow_title, section_header, note_bar
 from ui.preferences import load_preferences, save_preferences
+
+require_access()
 
 def _csv_export():
     """Export all user records as a single CSV with a record-type column."""

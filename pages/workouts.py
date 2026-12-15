@@ -2,10 +2,13 @@ from datetime import date, timedelta
 
 import pandas as pd
 import streamlit as st
+from ui.access import require_access
 
 from database import connect, get_profile
 from ui.components import empty_state, note_bar, section_header
 from ui.data_sources import load_workout_catalog, number_or_zero
+
+require_access()
 
 
 def _catalog_item(catalog, name):

@@ -2,10 +2,13 @@ from datetime import date, timedelta
 
 import pandas as pd
 import streamlit as st
+from ui.access import require_access
 from calculations import ACTIVITY, goal_estimate
 from database import connect, get_profile, record_weight, save_profile
 from ui.components import empty_state, eyebrow_title, note_bar, section_header, stat_card
 from ui.icons import svg
+
+require_access()
 
 
 def render():

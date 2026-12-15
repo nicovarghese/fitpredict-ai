@@ -1,9 +1,12 @@
 from datetime import date, timedelta
 import streamlit as st
+from ui.access import require_access
 import plotly.graph_objects as go
 from database import connect, get_profile
 from calculations import goal_estimate
 from ui.components import eyebrow_title, section_header, note_bar, empty_state
+
+require_access()
 
 def render():
     """Show transparent formula estimates based only on days with food records."""
