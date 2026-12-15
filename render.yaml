@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: fitpredict-ai
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT
+    disk:
+      name: fitpredict-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: FITPREDICT_DB_PATH
+        value: /var/data/fitness_tracker.db
+      - key: FITPREDICT_PREFS_PATH
+        value: /var/data/fitpredict_preferences.json

@@ -1,0 +1,147 @@
+exercise_name,MET_value,type,category,kcal_per_30min_70kg,kcal_per_hour_70kg
+Weight Lifting - Light Effort,3.5,strength,Weights,122,245
+Weight Lifting - Moderate Effort,5.0,strength,Weights,175,350
+Weight Lifting - Vigorous Effort,6.0,strength,Weights,210,420
+Bench Press,5.0,strength,Weights,175,350
+Incline Dumbbell Press,5.0,strength,Weights,175,350
+Chest Fly,4.0,strength,Weights,140,280
+Push-ups,3.8,strength,Bodyweight,133,266
+Push-ups - Vigorous,8.0,strength,Bodyweight,280,560
+Pull-ups,8.0,strength,Bodyweight,280,560
+Chin-ups,8.0,strength,Bodyweight,280,560
+Lat Pulldown,4.5,strength,Weights,158,315
+Seated Cable Row,4.5,strength,Weights,158,315
+Barbell Row,5.0,strength,Weights,175,350
+Deadlift,6.0,strength,Weights,210,420
+Romanian Deadlift,5.5,strength,Weights,192,385
+Back Squat,5.5,strength,Weights,192,385
+Front Squat,5.5,strength,Weights,192,385
+Goblet Squat,5.0,strength,Weights,175,350
+Bodyweight Squats,5.0,strength,Bodyweight,175,350
+Leg Press,5.0,strength,Weights,175,350
+Lunges,4.0,strength,Bodyweight,140,280
+Walking Lunges with Weights,5.0,strength,Weights,175,350
+Bulgarian Split Squat,5.0,strength,Weights,175,350
+Leg Extension,3.5,strength,Weights,122,245
+Leg Curl,3.5,strength,Weights,122,245
+Calf Raises,3.5,strength,Weights,122,245
+Hip Thrust,5.0,strength,Weights,175,350
+Overhead Shoulder Press,5.0,strength,Weights,175,350
+Lateral Raises,3.5,strength,Weights,122,245
+Front Raises,3.5,strength,Weights,122,245
+Face Pulls,3.5,strength,Weights,122,245
+Shrugs,3.5,strength,Weights,122,245
+Bicep Curls,3.5,strength,Weights,122,245
+Hammer Curls,3.5,strength,Weights,122,245
+Tricep Pushdown,3.5,strength,Weights,122,245
+Skull Crushers,3.5,strength,Weights,122,245
+Dips,5.0,strength,Bodyweight,175,350
+Plank,3.0,strength,Core,105,210
+Crunches,3.8,strength,Core,133,266
+Sit-ups,3.8,strength,Core,133,266
+Leg Raises,3.8,strength,Core,133,266
+Russian Twists,3.8,strength,Core,133,266
+Mountain Climbers,8.0,strength,Core,280,560
+Burpees,8.0,strength,Bodyweight,280,560
+Kettlebell Swings,9.8,strength,Kettlebell,343,686
+Kettlebell Workout,8.0,strength,Kettlebell,280,560
+Clean and Press,6.0,strength,Weights,210,420
+Snatch,6.0,strength,Weights,210,420
+Battle Ropes,10.3,strength,Conditioning,360,721
+Sled Push,8.0,strength,Conditioning,280,560
+Farmer's Walk,5.0,strength,Weights,175,350
+Resistance Band Workout,3.5,strength,Bands,122,245
+Circuit Training - Moderate,4.3,strength,Circuit,150,301
+Circuit Training - Vigorous,8.0,strength,Circuit,280,560
+Calisthenics - Moderate,3.8,strength,Bodyweight,133,266
+Calisthenics - Vigorous,8.0,strength,Bodyweight,280,560
+Powerlifting,6.0,strength,Weights,210,420
+Crossfit / WOD,8.0,strength,Conditioning,280,560
+Bodyweight Training - Vigorous,8.0,strength,Bodyweight,280,560
+Medicine Ball Slams,6.0,strength,Conditioning,210,420
+Box Jumps,8.0,strength,Plyometric,280,560
+Jump Squats,8.0,strength,Plyometric,280,560
+Treadmill Walking (3 mph),3.5,cardio,Walking,122,245
+Treadmill Brisk Walking (4 mph),5.0,cardio,Walking,175,350
+Incline Treadmill Walking,6.0,cardio,Walking,210,420
+"Walking (Slow, 2 mph)",2.8,cardio,Walking,98,196
+"Walking (Brisk, 3.5 mph)",4.3,cardio,Walking,150,301
+Power Walking,6.3,cardio,Walking,220,441
+Hiking,6.0,cardio,Outdoor,210,420
+Hiking with Backpack,7.8,cardio,Outdoor,273,546
+Jogging (5 mph),8.3,cardio,Running,290,581
+Running (6 mph),9.8,cardio,Running,343,686
+Running (7 mph),11.0,cardio,Running,385,770
+Running (8 mph),11.8,cardio,Running,413,826
+Running (9 mph),12.8,cardio,Running,448,896
+Running (10 mph),14.5,cardio,Running,508,1015
+Sprinting,15.0,cardio,Running,525,1050
+Running Intervals / HIIT,10.0,cardio,HIIT,350,700
+Stair Climbing Machine,9.0,cardio,Machine,315,630
+Stair Climbing (Stairs),8.8,cardio,Outdoor,308,616
+Elliptical Trainer,5.0,cardio,Machine,175,350
+Rowing Machine - Moderate,7.0,cardio,Machine,245,490
+Rowing Machine - Vigorous,8.5,cardio,Machine,298,595
+Stationary Bike - Light,5.3,cardio,Cycling,186,371
+Stationary Bike - Moderate,7.0,cardio,Cycling,245,490
+Stationary Bike - Vigorous,10.5,cardio,Cycling,368,735
+Spinning Class,8.5,cardio,Cycling,298,595
+"Cycling (Leisure, <10 mph)",4.0,cardio,Cycling,140,280
+Cycling (12-14 mph),8.0,cardio,Cycling,280,560
+Cycling (16-19 mph),12.0,cardio,Cycling,420,840
+Mountain Biking,8.5,cardio,Cycling,298,595
+Jump Rope - Slow,8.8,cardio,Conditioning,308,616
+Jump Rope - Fast,12.3,cardio,Conditioning,430,861
+Jumping Jacks,8.0,cardio,Conditioning,280,560
+High Knees,8.0,cardio,Conditioning,280,560
+HIIT Workout,9.0,cardio,HIIT,315,630
+Tabata,10.0,cardio,HIIT,350,700
+Aerobics - Low Impact,5.0,cardio,Group Class,175,350
+Aerobics - High Impact,7.3,cardio,Group Class,256,511
+Step Aerobics,8.5,cardio,Group Class,298,595
+Zumba,6.5,cardio,Group Class,228,455
+Dance - General,5.0,cardio,Dance,175,350
+Dance - Fast,7.8,cardio,Dance,273,546
+Kickboxing,10.3,cardio,Combat,360,721
+Boxing - Heavy Bag,5.8,cardio,Combat,203,406
+Boxing - Sparring,7.8,cardio,Combat,273,546
+Shadow Boxing,5.5,cardio,Combat,192,385
+Martial Arts (Karate/Judo),10.3,cardio,Combat,360,721
+Muay Thai,10.3,cardio,Combat,360,721
+Brazilian Jiu-Jitsu / Wrestling,6.0,cardio,Combat,210,420
+Swimming - Leisure,6.0,cardio,Swimming,210,420
+Swimming - Freestyle Moderate,8.3,cardio,Swimming,290,581
+Swimming - Freestyle Vigorous,10.0,cardio,Swimming,350,700
+Swimming - Breaststroke,10.3,cardio,Swimming,360,721
+Swimming - Butterfly,13.8,cardio,Swimming,483,966
+Water Aerobics,5.5,cardio,Swimming,192,385
+Football / Soccer - Casual,7.0,cardio,Sports,245,490
+Football / Soccer - Competitive,10.0,cardio,Sports,350,700
+Basketball - Casual,6.0,cardio,Sports,210,420
+Basketball - Game,8.0,cardio,Sports,280,560
+Cricket - Batting/Bowling,4.8,cardio,Sports,168,336
+Volleyball - Casual,3.0,cardio,Sports,105,210
+Volleyball - Competitive,6.0,cardio,Sports,210,420
+Badminton - Casual,4.5,cardio,Sports,158,315
+Badminton - Competitive,7.0,cardio,Sports,245,490
+Tennis - Doubles,6.0,cardio,Sports,210,420
+Tennis - Singles,8.0,cardio,Sports,280,560
+Table Tennis,4.0,cardio,Sports,140,280
+Squash,12.0,cardio,Sports,420,840
+Kabaddi,7.0,cardio,Sports,245,490
+Hockey,8.0,cardio,Sports,280,560
+Rugby,8.3,cardio,Sports,290,581
+Baseball / Softball,5.0,cardio,Sports,175,350
+Golf (Walking),4.8,cardio,Sports,168,336
+Rock Climbing,8.0,cardio,Outdoor,280,560
+Skipping / Playground Games,5.0,cardio,Outdoor,175,350
+Yoga - Hatha,2.5,flexibility,Mind-Body,88,175
+Yoga - Vinyasa / Power,4.0,flexibility,Mind-Body,140,280
+Pilates,3.0,flexibility,Mind-Body,105,210
+Stretching,2.3,flexibility,Mind-Body,80,161
+Tai Chi,3.0,flexibility,Mind-Body,105,210
+Foam Rolling / Mobility,2.0,flexibility,Mind-Body,70,140
+Warm-up / Light Calisthenics,3.5,flexibility,Mind-Body,122,245
+Housework - General,3.3,cardio,Daily Activity,116,231
+Gardening,4.0,cardio,Daily Activity,140,280
+Carrying Heavy Loads,7.5,strength,Daily Activity,262,525
